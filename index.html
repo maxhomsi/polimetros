@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caça aos Polígonos - Tema Escolar</title>
+    
+    <!-- Carregando a nova fonte "giz" diretamente da internet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dekko&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="start-screen" class="screen active">
+            <h1 class="game-title">Caça aos Polígonos</h1>
+            <p class="subtitle">Pronto para um desafio de geometria?</p>
+            <button id="start-button" class="btn">Começar!</button>
+        </div>
+        <div id="game-screen" class="screen">
+            <div id="progress-indicator"> <span id="current-question-number">1</span> </div>
+            <div id="polygon-image-container"><img id="polygon-image" src="" alt="Imagem de um polígono"></div>
+            <h2 id="question-text">Qual é o nome deste polígono?</h2>
+            <div id="options-container" class="options-grid"></div>
+        </div>
+        <div id="score-screen" class="screen">
+            <h2 class="score-title">Placar Final</h2>
+            <p class="score-details">Acertos: <span id="correct-answers">0</span></p>
+            <p class="score-details">Erros: <span id="wrong-answers">0</span></p>
+            <p id="feedback-text" class="feedback"></p>
+            <button id="restart-button" class="btn">Jogar Novamente</button>
+            <div id="confetti-container"></div>
+        </div>
+    </div>
+
+    <!-- Áudios do Jogo carregados da internet -->
+    <audio id="success-sound" src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_c893d73160.mp3?filename=success-1-6297.mp3" preload="auto"></audio>
+    <audio id="error-sound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_73114282a6.mp3?filename=error-126627.mp3" preload="auto"></audio>
+    <audio id="cheering-sound" src="https://cdn.pixabay.com/download/audio/2022/11/11/audio_03d2a34891.mp3?filename=small-group-cheer-and-applause-6362.mp3" preload="auto"></audio>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

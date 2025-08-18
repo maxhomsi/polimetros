@@ -1,0 +1,72 @@
+[
+  {
+    "img": "triangulo.svg",
+    "nomeCorreto": "Triângulo",
+    "opcoesNome": ["Triângulo", "Quadrado", "Círculo", "Pentágono", "Heptágono"],
+    "ladosVerticesCorreto": "3 lados, 3 vértices",
+    "opcoesLadosVertices": ["3 lados, 3 vértices", "4 lados, 4 vértices", "5 lados, 5 vértices", "Nenhum lado"]
+  },
+  {
+    "img": "quadrado.svg",
+    "nomeCorreto": "Quadrado",
+    "opcoesNome": ["Quadrado", "Retângulo", "Triângulo", "Hexágono", "Losango"],
+    "ladosVerticesCorreto": "4 lados, 4 vértices",
+    "opcoesLadosVertices": ["4 lados, 4 vértices", "2 lados, 4 vértices", "6 lados, 6 vértices", "4 lados, 2 vértices"]
+  },
+  {
+    "img": "retangulo.svg",
+    "nomeCorreto": "Retângulo",
+    "opcoesNome": ["Retângulo", "Quadrado", "Paralelogramo", "Pentágono", "Triângulo"],
+    "ladosVerticesCorreto": "4 lados, 4 vértices",
+    "opcoesLadosVertices": ["4 lados, 4 vértices", "5 lados, 5 vértices", "6 lados, 6 vértices", "8 lados, 8 vértices"]
+  },
+  {
+    "img": "pentagono.svg",
+    "nomeCorreto": "Pentágono",
+    "opcoesNome": ["Pentágono", "Hexágono", "Heptágono", "Octógono", "Quadrado"],
+    "ladosVerticesCorreto": "5 lados, 5 vértices",
+    "opcoesLadosVertices": ["5 lados, 5 vértices", "6 lados, 6 vértices", "4 lados, 4 vértices", "7 lados, 7 vértices"]
+  },
+  {
+    "img": "hexagono.svg",
+    "nomeCorreto": "Hexágono",
+    "opcoesNome": ["Hexágono", "Pentágono", "Octógono", "Heptágono", "Decágono"],
+    "ladosVerticesCorreto": "6 lados, 6 vértices",
+    "opcoesLadosVertices": ["6 lados, 6 vértices", "5 lados, 5 vértices", "7 lados, 7 vértices", "8 lados, 8 vértices"]
+  },
+  {
+    "img": "octogono.svg",
+    "nomeCorreto": "Octógono",
+    "opcoesNome": ["Octógono", "Heptágono", "Decágono", "Hexágono", "Nonágono"],
+    "ladosVerticesCorreto": "8 lados, 8 vértices",
+    "opcoesLadosVertices": ["8 lados, 8 vértices", "7 lados, 7 vértices", "9 lados, 9 vértices", "10 lados, 10 vértices"]
+  },
+  {
+    "img": "circulo.svg",
+    "nomeCorreto": "Círculo",
+    "opcoesNome": ["Círculo", "Elipse", "Triângulo", "Bola", "Octógono"],
+    "ladosVerticesCorreto": "Não possui lados ou vértices",
+    "opcoesLadosVertices": ["Não possui lados ou vértices", "1 lado, 0 vértices", "Lados infinitos", "3 lados, 3 vértices"]
+  },
+  {
+    "img": "losango.svg",
+    "nomeCorreto": "Losango",
+    "opcoesNome": ["Losango", "Quadrado", "Retângulo", "Trapézio", "Triângulo"],
+    "ladosVerticesCorreto": "4 lados, 4 vértices",
+    "opcoesLadosVertices": ["4 lados, 4 vértices", "3 lados, 3 vértices", "5 lados, 5 vértices", "4 lados, 5 vértices"]
+  },
+  {
+    "img": "trapezio.svg",
+    "nomeCorreto": "Trapézio",
+    "opcoesNome": ["Trapézio", "Paralelogramo", "Retângulo", "Pentágono", "Losango"],
+    "ladosVerticesCorreto": "4 lados, 4 vértices",
+    "opcoesLadosVertices": ["4 lados, 4 vértices", "5 lados, 4 vértices", "3 lados, 4 vértices", "4 lados, 3 vértices"]
+  },
+  {
+    "img": "estrela.svg",
+    "nomeCorreto": "Estrela",
+    "opcoesNome": ["Estrela", "Pentágono", "Decágono", "Hexágono", "Círculo"],
+    "ladosVerticesCorreto": "10 lados, 5 vértices (pontas)",
+    "opcoesLadosVertices": ["10 lados, 5 vértices (pontas)", "5 lados, 5 vértices", "10 lados, 10 vértices", "8 lados, 8 vértices"]
+  }
+]
